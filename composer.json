@@ -1,0 +1,9 @@
+{
+  "name": "drupal/menus_attribute",
+  "description": "Attributes for menu links",
+  "type": "drupal-module",
+  "license": "GPL-2.0-or-later",
+  "require": {
+    "drupal/core": "^8 || ^9 || ^10"
+  }
+}
